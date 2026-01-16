@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Commute Sense UIC</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <!-- Mapbox CSS -->
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.css" rel="stylesheet" />
+
+  <style>
+    #map {
+      width: 100%;
+      height: 100%;
+    }
+    .results-box {
+      margin-top: 10px;
+      padding: 10px;
+      border: 1px solid #ddd;
+      background: #fafafa;
+      font-size: 14px;
+      max-height: 500px;
+      overflow-y: auto;
+    }
+    .option-card {
+      padding: 8px;
+      background: #f5f5f5;
+      margin-bottom: 6px;
+      border-radius: 4px;
+    }
+    select, button, input {
+      padding: 6px;
+      margin-top: 5px;
+      width: 100%;
+    }
+    .dropdown-menu {
+      position: absolute;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-shadow: 0px 4px 16px rgba(0,0,0,0.12);
+      padding: 6px 0;
+      width: 220px;
+      display: none;
+      z-index: 1000;
+    }
+    .dropdown-menu div {
+      padding: 8px 14px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .dropdown-menu div:hover {
+      background: #f2f4f7;
+    }
+    .submenu {
+      position: absolute;
+      left: 220px;
+      top: 0;
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-shadow: 0px 4px 16px rgba(0,0,0,0.12);
+      padding: 6px 0;
+      width: 200px;
+      display: none;
+    }
+    .menu-item:hover .submenu {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">Commute Sense UIC</div>
+    <div class="links">
+      <a href="#">About</a>
+      <a href="#">Settings</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="sidebar">
+
+    <!-- Starting Point -->
+    <label>Starting Point</label>
+    <input type="text" id="startInput" placeholder="Click to select" readonly />
+
+    <!-- Floating Region/Place Menu -->
+    <div id="contextMenu" class="dropdown-menu"></div>
+
+    <!-- Destination (Always UIC) -->
+    <label>Destination (UIC)</label>
+    <input type="text" id="destInput" value="UIC Campus" readonly />
+
+    <!-- Results -->
+    <div id="resultsBox" class="results-box">
+      Select a station from map or dropdown to view commute data.
+    </div>
+
+    <!-- Weather Icon -->
+    <div class="weather">
+      <img id="weatherIcon" src="" alt="Weather icon" style="width:35px;height:35px;" />
+      <span id="weatherText"></span>
+    </div>
+
+  </section>
+
+  <section class="map">
+    <div id="map"></div>
+  </section>
+</main>
+
+<!-- Mapbox JS -->
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.js"></script>
+
+<script>
+
+  mapboxgl.accessToken = "{{ mapbox_token }}";
+
+  const map = new mapboxgl.Map({
+    container: 'map',
+    style: 'mapbox://styles/mapbox/light-v11',
+    center: [-87.6505, 41.8708],
+    zoom: 10
+  });
+
+  // UIC Marker
+  new mapboxgl.Marker({ color: 'green' })
+    .setLngLat([-87.6505, 41.8708])
+    .setPopup(new mapboxgl.Popup().setHTML("UIC Campus"))
+    .addTo(map);
+
+  // Weather Display
+  async function loadWeather() {
+    try {
+      const response = await fetch('/api/weather');
+      const data = await response.json();
+
+      if (!data.current) {
+        document.getElementById('weatherText').textContent = 'Weather unavailable';
+        return;
+      }
+
+      document.getElementById('weatherText').textContent =
+        `${data.current.temp || 'N/A'}°F ${data.current.weather || ''}`;
+
+      const icon = data.raw?.weather?.weather?.[0]?.icon || '10d';
+      document.getElementById('weatherIcon').src =
+        `https://openweathermap.org/img/wn/${icon}.png`;
+
+    } catch {
+      document.getElementById('weatherText').textContent = 'Weather unavailable';
+    }
+  }
+  loadWeather();
+
+  // Place Markers
+  async function loadCityMarkers() {
+    const response = await fetch('/api/cities');
+    const cities = await response.json();
+
+    cities.forEach(city => {
+      const popupHTML = `
+        <strong>${city.city}</strong><br>
+        Region: ${city.region}<br>
+        Metra Lines: ${city.metra.map(m => m.line).join(", ") || 'None'}<br>
+        <button id="select-${city.city.replace(/\s+/g,'')}" 
+                style="margin-top:5px;padding:4px 8px;">
+          Select City
+        </button>`;
+
+      const popup = new mapboxgl.Popup().setHTML(popupHTML);
+
+      new mapboxgl.Marker({ color: 'blue' })
+        .setLngLat([city.lon, city.lat])
+        .setPopup(popup)
+        .addTo(map);
+
+      popup.on('open', () => {
+        document.getElementById(`select-${city.city.replace(/\s+/g,'')}`)
+          .addEventListener('click', () => {
+            document.getElementById('startInput').value = city.city;
+            document.getElementById('startInput').setAttribute("data-region", city.region);
+            loadCommuteData(city.region, city.city);
+          });
+      });
+    });
+  }
+  loadCityMarkers();
+
+  // Load Commute Info
+  async function loadCommuteData(region, place, lon = null, lat = null, label = null) {
+    document.getElementById('startInput').value = label || place;
+    document.getElementById('startInput').setAttribute("data-region", region);
+    document.getElementById('destInput').value = "UIC Arc";
+
+    const res = await fetch(`/api/commute_summary/${region}/${place}`);
+    const data = await res.json();
+
+    console.log("API Response:", data);
+
+    if (data.error) {
+      document.getElementById('resultsBox').innerHTML = "No data available.";
+      return;
+    }
+
+    let weatherHTML = "";
+    if (data.weather) {
+      weatherHTML = `
+        <h3>Weather</h3>
+        Temp: ${data.weather.temp_c}°C<br>
+        Wind: ${data.weather.wind_mps} m/s<br>
+        Precip: ${data.weather.precip_mm} mm<br><hr>`;
+    }
+
+    let optionsHTML = "<h3>Commute Options</h3>";
+    data.options.forEach((opt, i) => {
+      optionsHTML += `
+        <div class="option-card">
+          Option ${i + 1}<br>
+          ${opt.agency} / ${opt.mode}<br>
+          Route: ${opt.route_id}<br>
+          From: ${opt.origin}<br>
+          To: ${opt.destination}<br>
+          Departs: ${new Date(opt.timestamp_utc).toLocaleTimeString()}<br>
+          Travel Time: ${opt.travel_time_min} mins<br>
+          Effective Time: ${opt.effective_time_min} mins<br>
+        </div>`;
+    });
+
+    document.getElementById('resultsBox').innerHTML = weatherHTML + optionsHTML;
+  }
+
+  // Region → Place Dropdown
+  const startInput = document.getElementById("startInput");
+  const contextMenu = document.getElementById("contextMenu");
+
+  startInput.addEventListener("click", async () => {
+    contextMenu.style.display = "block";
+    contextMenu.style.top = startInput.offsetTop + startInput.offsetHeight + "px";
+    contextMenu.style.left = startInput.offsetLeft + "px";
+
+    const regions = await fetch('/api/list_regions').then(r => r.json());
+    contextMenu.innerHTML = "";
+
+    regions.forEach(region => {
+      const regionItem = document.createElement("div");
+      regionItem.classList.add("menu-item");
+      regionItem.textContent = region;
+
+      const submenu = document.createElement("div");
+      submenu.classList.add("submenu");
+      regionItem.appendChild(submenu);
+      contextMenu.appendChild(regionItem);
+
+      regionItem.addEventListener("mouseenter", async () => {
+        submenu.innerHTML = "";
+        const places = await fetch(`/api/list_places/${region}`).then(r => r.json());
+
+        places.forEach(place => {
+          const placeItem = document.createElement("div");
+          placeItem.textContent = place;
+          placeItem.onclick = () => {
+            startInput.value = place;
+            startInput.setAttribute("data-region", region);
+            contextMenu.style.display = "none";
+            loadCommuteData(region, place);
+          };
+          submenu.appendChild(placeItem);
+        });
+      });
+    });
+  });
+
+  // Close Dropdown Menu
+  document.addEventListener("click", (e) => {
+    if (!contextMenu.contains(e.target) && e.target !== startInput) {
+      contextMenu.style.display = "none";
+    }
+  });
+
+</script>
+
+</body>
+</html>

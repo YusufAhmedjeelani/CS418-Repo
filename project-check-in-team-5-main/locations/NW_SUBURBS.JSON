@@ -1,0 +1,116 @@
+{
+  "Northwest Suburbs": {
+    "Park Ridge": {
+      "metra": [
+        {
+          "origin_stop_id": "PARKRIDGE",
+          "line": "UP-NW"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.0111,
+        "origin_lon": -87.8406
+      }
+    },
+
+    "Des Plaines": {
+      "metra": [
+        {
+          "origin_stop_id": "DESPLAINES",
+          "line": "UP-NW"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.0410,
+        "origin_lon": -87.9000
+      }
+    },
+
+    "Mount Prospect": {
+      "metra": [
+        {
+          "origin_stop_id": "MOUNTPROSPECT",
+          "line": "UP-NW"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.0664,
+        "origin_lon": -87.9373
+      }
+    },
+
+    "Arlington Heights": {
+      "metra": [
+        {
+          "origin_stop_id": "ARLINGTONHEIGHTS",
+          "line": "UP-NW"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.0884,
+        "origin_lon": -87.9806
+      }
+    },
+
+    "Palatine": {
+      "metra": [
+        {
+          "origin_stop_id": "PALATINE",
+          "line": "UP-NW"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.1103,
+        "origin_lon": -88.0342
+      }
+    },
+
+    "Barrington": {
+      "metra": [
+        {
+          "origin_stop_id": "BARRINGTON",
+          "line": "UP-NW"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.1539,
+        "origin_lon": -88.1362
+      }
+    },
+
+    "Schaumburg": {
+      "metra": [
+        {
+          "origin_stop_id": "SCHAUMBURG",
+          "line": "MD-W"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.0334,
+        "origin_lon": -88.0834
+      }
+    },
+
+    "Elgin": {
+      "metra": [
+        {
+          "origin_stop_id": "ELGIN",
+          "line": "MD-W"
+        }
+      ],
+      
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.0370,
+        "origin_lon": -88.2810
+      }
+    }
+  }
+}

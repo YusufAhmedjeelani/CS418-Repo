@@ -1,0 +1,130 @@
+{
+  "West Suburbs": {
+    "Oak Park": {
+      "metra": [
+        {
+          "origin_stop_id": "OAKPARK",
+          "line": "UP-W"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8880,
+        "origin_lon": -87.7890
+      }
+    },
+
+    
+    "Elmhurst": {
+      "metra": [
+        {
+          "origin_stop_id": "ELMHURST",
+          "line": "UP-W"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8995,
+        "origin_lon": -87.9403
+      }
+    },
+
+    "Lombard": {
+      "metra": [
+        {
+          "origin_stop_id": "LOMBARD",
+          "line": "UP-W"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8800,
+        "origin_lon": -88.0150
+      }
+    },
+
+    "Glen Ellyn": {
+      "metra": [
+        {
+          "origin_stop_id": "GLENELLYN",
+          "line": "UP-W"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8770,
+        "origin_lon": -88.0670
+      }
+    },
+
+    "Wheaton": {
+      "metra": [
+        {
+          "origin_stop_id": "WHEATON",
+          "line": "UP-W"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8640,
+        "origin_lon": -88.1080
+      }
+    },
+
+    "Geneva": {
+      "metra": [
+        {
+          "origin_stop_id": "GENEVA",
+          "line": "UP-W"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8875,
+        "origin_lon": -88.3054
+      }
+    },
+
+    "Downers Grove": {
+      "metra": [
+        {
+          "origin_stop_id": "DOWNERSGROVE",
+          "line": "BNSF"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8089,
+        "origin_lon": -88.0112
+      }
+    },
+
+    "Naperville": {
+      "metra": [
+        {
+          "origin_stop_id": "NAPERVILLE",
+          "line": "BNSF"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.7508,
+        "origin_lon": -88.1535
+      }
+    },
+
+    "Aurora": {
+      "metra": [
+        {
+          "origin_stop_id": "AURORA",
+          "line": "BNSF"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.7606,
+        "origin_lon": -88.3201
+      }
+    }
+  }
+}

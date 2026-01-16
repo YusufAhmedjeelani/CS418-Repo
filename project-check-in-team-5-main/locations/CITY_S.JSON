@@ -1,0 +1,106 @@
+{
+  "City South": {
+    "Pilsen": {
+      "metra": [],
+      "cta": [
+        {
+          "mapid": 41080,
+          "name": "18th (Pink Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.8577,
+        "origin_lon": -87.6691
+      }
+    },
+
+    "China Town": {
+      "metra": [],
+      "cta": [
+        {
+          "mapid": 40140,
+          "name": "Cermak-Chinatown (Red Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.8523,
+        "origin_lon": -87.6288
+      }
+    },
+
+    "Bronzeville": {
+      "metra": [],
+      "cta": [
+        {
+          "mapid": 40580,
+          "name": "35th-Bronzeville-IIT (Green Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.8347,
+        "origin_lon": -87.6171
+      }
+    },
+
+    "Kenwood": {
+      "metra": [],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8095,
+        "origin_lon": -87.5937
+      }
+    },
+
+    "Hyde Park": {
+      "metra": [
+        {
+          "origin_stop_id": "HYDEPARK",
+          "line": "ME"
+        }
+      ],
+      "cta": [
+        {
+          "mapid": 40290,
+          "name": "Hyde Park Blvd (ME Adjacent CTA Stop)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.7943,
+        "origin_lon": -87.5907
+      }
+    },
+
+    "Englewood": {
+      "metra": [
+        {
+          "origin_stop_id": "ENGLEWOOD",
+          "line": "RI"
+        }
+      ],
+      "cta": [
+        {
+          "mapid": 40940,
+          "name": "63rd (Red Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.7754,
+        "origin_lon": -87.6413
+      }
+    },
+
+    "West Chesterfield": {
+      "metra": [
+        {
+          "origin_stop_id": "WESTCHESTERFIELD",
+          "line": "ME"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.7362,
+        "origin_lon": -87.6139
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "North Shore": {
+    "Evanston": {
+      "metra": [
+        {
+          "origin_stop_id": "EVANSTON",
+          "line": "UP-N"
+        },
+        {
+          "origin_stop_id": "DEERFIELD",
+          "line": "MD-N"
+        }
+      ],
+      "cta": [
+        {
+          "mapid": 30170,
+          "name": "Davis (Purple Line)"
+        },
+        {
+          "mapid": 30140,
+          "name": "Main (Purple Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 42.0505,
+        "origin_lon": -87.6833
+      }
+    },
+
+    "Wilmette": {
+      "metra": [
+        {
+          "origin_stop_id": "WILMETTE",
+          "line": "UP-N"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.0723,
+        "origin_lon": -87.7228
+      }
+    },
+
+    "Winnetka": {
+      "metra": [
+        {
+          "origin_stop_id": "WINNETKA",
+          "line": "UP-N"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.1155,
+        "origin_lon": -87.7416
+      }
+    },
+
+    "Glencoe": {
+      "metra": [
+        {
+          "origin_stop_id": "GLENCOE",
+          "line": "UP-N"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.135,
+        "origin_lon": -87.7591
+      }
+    },
+
+    "Highland Park": {
+      "metra": [
+        {
+          "origin_stop_id": "HIGHLANDPARK",
+          "line": "UP-N"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.1817,
+        "origin_lon": -87.8007
+      }
+    },
+
+    "Lake Forest": {
+      "metra": [
+        {
+          "origin_stop_id": "LAKEFOREST",
+          "line": "UP-N"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.2586,
+        "origin_lon": -87.8406
+      }
+    },
+
+    "Deerfield": {
+      "metra": [
+        {
+          "origin_stop_id": "DEERFIELD",
+          "line": "MD-N"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.1711,
+        "origin_lon": -87.8445
+      }
+    },
+
+    "Northbrook": {
+      "metra": [
+        {
+          "origin_stop_id": "NORTHBROOK",
+          "line": "MD-N"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 42.1275,
+        "origin_lon": -87.8289
+      }
+    }
+  }
+}

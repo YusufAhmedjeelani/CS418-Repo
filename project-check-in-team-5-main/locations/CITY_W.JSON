@@ -1,0 +1,86 @@
+{
+  "City West": {
+    "Forest-Oak Park": {
+      "metra": [
+        {
+          "origin_stop_id": "OAKPARK",
+          "line": "UP-W"
+        }
+      ],
+      "cta": [
+        {
+          "mapid": 40050,
+          "name": "Harlem (Blue Line)"
+        },
+        {
+          "mapid": 40750,
+          "name": "Oak Park (Blue Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.8875,
+        "origin_lon": -87.7885
+      }
+    },
+
+    "Berwyn": {
+      "metra": [
+        {
+          "origin_stop_id": "BERWYN",
+          "line": "BNSF"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8500,
+        "origin_lon": -87.7937
+      }
+    },
+
+    "Cicero": {
+      "metra": [
+        {
+          "origin_stop_id": "CICERO",
+          "line": "BNSF"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8445,
+        "origin_lon": -87.7440
+      }
+    },
+
+    "Little Village": {
+      "metra": [],
+      "cta": [
+        {
+          "mapid": 40600,
+          "name": "26th (Pink Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.8426,
+        "origin_lon": -87.7051
+      }
+    },
+
+    "Stickney": {
+      "metra": [],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.8175,
+        "origin_lon": -87.7823
+      }
+    },
+
+    "Bedford park": {
+      "metra": [],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.7503,
+        "origin_lon": -87.7439
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "City North": {
+    "Lincoln Park": {
+      "metra": [],
+      "cta": [
+        {
+          "mapid": 41320,
+          "name": "Fullerton (Red/Brown/Purple)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.9250,
+          "origin_lon": -87.6490
+      }
+    },
+
+    "Streeterville": {
+      "metra": [],
+      "cta": [
+        {
+          "mapid": 40330,
+          "name": "Chicago (Red)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.8917,
+        "origin_lon": -87.6200
+      }
+    },
+
+    "Logan Square": {
+      "metra": [],
+      "cta": [
+        {
+          "mapid": 41020,
+          "name": "Logan Square (Blue Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.9294,
+        "origin_lon": -87.7070
+      }
+    },
+
+    "Elmwood Park": {
+      "metra": [
+        {
+          "origin_stop_id": "ELMWOODPARK",
+          "line": "MD-W"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.9210,
+        "origin_lon": -87.8090
+      }
+    },
+
+    "Austin": {
+      "metra": [],
+      "cta": [
+        {
+          "mapid": 40020,
+          "name": "Austin (Green Line)"
+        }
+      ],
+      "drive": {
+        "origin_lat": 41.8870,
+        "origin_lon": -87.7600
+      }
+    }
+  }
+}
+

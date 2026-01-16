@@ -1,0 +1,87 @@
+{
+  "Southwest Suburbs": {
+    "Palos Heights": {
+      "metra": [
+        {
+          "origin_stop_id": "PALOSHEIGHTS",
+          "line": "SWS"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.6636,
+        "origin_lon": -87.7964
+      }
+    },
+
+    
+    "Palos Park": {
+      "metra": [
+        {
+          "origin_stop_id": "PALOSPARK",
+          "line": "SWS"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.6604,
+        "origin_lon": -87.8301
+      }
+    },
+
+    "Mokena": {
+      "metra": [
+        {
+          "origin_stop_id": "MOKENA",
+          "line": "RI"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.5345,
+        "origin_lon": -87.8876
+      }
+    },
+
+    "New Lenox": {
+      "metra": [
+        {
+          "origin_stop_id": "NEWLENOX",
+          "line": "RI"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.5111,
+        "origin_lon": -87.9656
+      }
+    },
+
+    "Joliet": {
+      "metra": [
+        {
+          "origin_stop_id": "JOLIET_SWS",
+          "line": "SWS"
+        },
+        {
+          "origin_stop_id": "JOLIET_RI",
+          "line": "RI"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.5250,
+        "origin_lon": -88.0817
+      }
+    },
+
+    "Bridgeview": {
+      "metra": [],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.7403,
+        "origin_lon": -87.8045
+      }
+    }
+  }
+}

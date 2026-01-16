@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #111;
+}
+
+/* Navbar */
+header {
+  border-bottom: 2px solid #000;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+.logo {
+  font-weight: bold;
+  font-size: 1.5em;
+}
+.links a {
+  text-decoration: none;
+  color: black;
+  margin-left: 30px;
+  font-size: 1.1em;
+}
+
+/* Layout */
+main {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+.sidebar {
+  width: 35%;
+  border-right: 2px solid #000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.sidebar label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.sidebar input {
+  width: 90%;
+  margin: 5px 0 10px;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 1em;
+  outline: none;
+}
+
+.add-destination {
+  background: none;
+  border: none;
+  color: black;
+  font-size: 1em;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.info {
+  font-size: 1.1em;
+  border-top: 2px solid #000;
+  margin-top: 15px;
+  padding-top: 15px;
+}
+
+.weather {
+  display: flex;
+  align-items: center;
+  border-top: 2px solid #000;
+  margin-top: 20px;
+  padding-top: 15px;
+}
+.weather img {
+  width: 35px;
+  height: 35px;
+  margin-right: 10px;
+}
+
+/* Map section */
+.map {
+  width: 65%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.map img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

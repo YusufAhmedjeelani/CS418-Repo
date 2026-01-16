@@ -1,0 +1,106 @@
+{
+  "South Suburbs": {
+    "Homewood": {
+      "metra": [
+        {
+          "origin_stop_id": "HOMEWOOD",
+          "line": "ME"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.5592,
+        "origin_lon": -87.6647
+      }
+    },
+
+    
+    "Flossmoor": {
+      "metra": [
+        {
+          "origin_stop_id": "FLOSSMOOR",
+          "line": "ME"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.5420,
+        "origin_lon": -87.6842
+      }
+    },
+
+    "Matteson": {
+      "metra": [
+        {
+          "origin_stop_id": "MATTESON",
+          "line": "ME"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.5075,
+        "origin_lon": -87.7134
+      }
+    },
+
+    "Tinley Park": {
+      "metra": [
+        {
+          "origin_stop_id": "TINLEYPARK",
+          "line": "RI"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.5734,
+        "origin_lon": -87.8039
+      }
+    },
+
+    "Orland Park": {
+      "metra": [
+        {
+          "origin_stop_id": "ORLANDPARK",
+          "line": "SWS"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.6303,
+        "origin_lon": -87.8539
+      }
+    },
+
+    "Oak Forest": {
+      "metra": [
+        {
+          "origin_stop_id": "OAKFOREST",
+          "line": "RI"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.6042,
+        "origin_lon": -87.7439
+      }
+    },
+
+    "Blue Island": {
+      "metra": [
+        {
+          "origin_stop_id": "BLUEISLAND_ME",
+          "line": "ME"
+        },
+        {
+          "origin_stop_id": "BLUEISLAND_RI",
+          "line": "RI"
+        }
+      ],
+      "cta": [],
+      "drive": {
+        "origin_lat": 41.6570,
+        "origin_lon": -87.6819
+      }
+    }
+  }
+}
