@@ -1,0 +1,15 @@
+time_of_day,precip_bin,drive_score,cta_score,metra_score,best_mode
+Morning,Clear,10,15,14,Driving
+Morning,Light,12,16,15,Driving
+Morning,Moderate,15,15,14,Metra
+Morning,Heavy,18,16,14,Metra
+
+Rush Hour,Clear,20,15,14,Metra
+Rush Hour,Light,22,16,15,Metra
+Rush Hour,Moderate,25,17,16,Metra
+Rush Hour,Heavy,28,19,17,Metra
+
+Evening,Clear,12,16,15,Driving
+Evening,Light,14,17,16,Driving
+Evening,Moderate,17,19,18,Driving
+Evening,Heavy,20,21,20,Driving

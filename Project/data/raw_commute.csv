@@ -1,0 +1,28 @@
+mode,travel_time,precipitation,windspeed,source,notes
+CTA,33,0.0,4.5,cta_api,normal service
+CTA,40,2.1,6.0,cta_api,"rain causing delays"
+CTA,,1.5,7.2,cta_api,"missing travel time"
+CTA,29,0.0,5.1,cta_api,
+CTA,55,3.8,9.4,cta_api,"major delay"
+CTA,36,0.3,5.7,cta_api,"slight rain"
+CTA,43,2.9,8.3,cta_api,"rain & slow boarding"
+
+Driving,25,0.0,4.5,tomtom_api,"light traffic"
+Driving,37,1.9,6.0,tomtom_api,"accident on I-94"
+Driving,29,0.0,4.8,tomtom_api,
+Driving,,2.5,8.1,tomtom_api,"ETA unavailable"
+Driving,40,4.2,10.0,tomtom_api,"heavy rain congestion"
+Driving,26,0.0,4.3,tomtom_api,
+Driving,31,0.4,5.0,tomtom_api,
+Driving,34,1.2,6.7,tomtom_api,
+Driving,42,3.0,8.4,tomtom_api,
+Driving,50,4.5,11.1,tomtom_api,"storm slowdown"
+
+Metra,32,0.0,4.0,metra_api,"on time"
+Metra,35,0.6,5.2,metra_api,"slight rain but on time"
+Metra,39,1.8,6.5,metra_api,"minor weather delay"
+Metra,40,3.2,8.0,metra_api,"rain causing slow orders"
+Metra,,2.0,7.1,metra_api,"missing travel time from feed"
+Metra,40,3.7,8.8,metra_api,"heavier rain"
+Metra,38,,6.0,metra_api,"missing precipitation value"
+Metra,34,0.0,4.3,metra_api,"express run"

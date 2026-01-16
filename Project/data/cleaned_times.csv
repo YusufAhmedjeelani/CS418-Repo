@@ -1,0 +1,21 @@
+mode,time_of_day,travel_time,gamma,precipitation,windspeed
+Driving,Morning,25,0.15,0.0,3.2
+Driving,Morning,27,0.18,0.0,3.8
+Driving,Rush Hour,44,0.75,0.0,6.5
+Driving,Rush Hour,48,0.82,0.0,7.1
+Driving,Evening,32,0.40,0.0,4.5
+Driving,Evening,35,0.45,0.0,4.9
+
+CTA,Morning,33,0.30,0.0,3.5
+CTA,Morning,36,0.32,0.0,3.9
+CTA,Rush Hour,35,0.40,0.0,4.2
+CTA,Rush Hour,38,0.42,0.0,4.8
+CTA,Evening,40,0.60,0.0,4.0
+CTA,Evening,43,0.62,0.0,4.3
+
+Metra,Morning,30,0.25,0.0,3.0
+Metra,Morning,32,0.27,0.0,3.4
+Metra,Rush Hour,34,0.35,0.0,3.8
+Metra,Rush Hour,37,0.38,0.0,4.1
+Metra,Evening,38,0.62,0.0,3.6
+Metra,Evening,41,0.68,0.0,3.9

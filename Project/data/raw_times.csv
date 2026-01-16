@@ -1,0 +1,23 @@
+mode,time_of_day,travel_time,gamma,precipitation,windspeed,source,notes
+Driving,Morning,25,0.15,0.0,3.2,tomtom_api,"light traffic"
+Driving,Morning,27,0.18,0.0,3.8,tomtom_api,"no congestion"
+Driving,Morning,,0.20,0.0,4.0,tomtom_api,"missing travel time"
+Driving,Rush Hour,44,0.75,0.0,6.5,tomtom_api,"I-90 heavy congestion"
+Driving,Rush Hour,48,0.82,0.0,7.1,tomtom_api,"stop-and-go"
+Driving,Rush Hour,52,,0.0,7.8,tomtom_api,"missing gamma"
+Driving,Evening,32,0.40,0.0,4.5,tomtom_api,"traffic easing"
+Driving,Evening,35,0.45,0.0,4.9,tomtom_api,"moderate traffic"
+
+CTA,Morning,33,0.30,0.0,3.5,cta_api,"normal blue line"
+CTA,Morning,36,0.32,,3.9,cta_api,"missing precipitation"
+CTA,Rush Hour,35,0.40,0.0,4.2,cta_api,"more express trains"
+CTA,Rush Hour,38,0.42,0.0,4.8,cta_api,"crowded but frequent"
+CTA,Evening,40,0.60,0.0,4.0,cta_api,"less frequent service"
+CTA,Evening,43,,0.0,4.3,cta_api,"missing gamma"
+
+Metra,Morning,30,0.25,0.0,3.0,metra_api,"UP-NW local"
+Metra,Morning,32,0.27,0.0,3.4,metra_api,"short delay"
+Metra,Rush Hour,34,0.35,0.0,3.8,metra_api,"express pattern"
+Metra,Rush Hour,37,0.38,0.0,4.1,metra_api,"small holding"
+Metra,Evening,38,0.62,0.0,3.6,metra_api,"more stops"
+Metra,Evening,41,0.68,,3.9,metra_api,"missing precipitation"
